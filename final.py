@@ -27,8 +27,9 @@ print("Connection successful!")
 
 
 class Window():
+    """Graphical user interface for the vocabulary quiz application."""
     def __init__(self):
-        """Graphical user interface for the vocabulary quiz application."""
+        """Initialize the main window, widgets, and application state."""
         self.window = Tk()
         self.window.title("Vocabulary Quiz")
 
