@@ -1,1 +1,2 @@
-# final_project
+# .gitignore
+my-large-video.mp4
